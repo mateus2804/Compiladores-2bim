@@ -1,0 +1,47 @@
+// Teste de estruturas aninhadas e operador seta
+#include <stdio.h>
+#include <stdlib.h>
+
+struct Endereco {
+    char rua[50];
+    int numero;
+    char cidade[30];
+};
+
+struct Pessoa {
+    char nome[50];
+    int idade;
+    struct Endereco endereco;
+};
+
+int main() {
+    // Estrutura simples
+    struct Pessoa p1;
+    p1.idade = 25;
+
+    // Estrutura com inicialização
+    struct Pessoa p2 = {"Maria", 30};
+
+    // Ponteiro para estrutura
+    struct Pessoa *ptr = (struct Pessoa *)malloc(sizeof(struct Pessoa));
+    ptr->idade = 35;
+
+    // Acesso a estrutura aninhada
+    p1.endereco.numero = 123;
+
+    printf("Idade de p1: %d\n", p1.idade);
+    printf("Idade de p2: %d\n", p2.idade);
+    printf("Idade via ponteiro: %d\n", ptr->idade);
+    printf("Número do endereço: %d\n", p1.endereco.numero);
+
+    // Array de estruturas
+    struct Pessoa pessoas[3];
+    int i;
+    for (i = 0; i < 3; i++) {
+        pessoas[i].idade = 20 + i;
+    }
+
+    free(ptr);
+
+    return 0;
+}

@@ -1,0 +1,12 @@
+// ERRO INTENCIONAL: Ponto e vírgula faltando em declaração
+#include <stdio.h>
+
+int main() {
+    int a = 10
+    int b = 20;
+    int soma = a + b;
+
+    printf("Soma: %d\n", soma);
+
+    return 0;
+}

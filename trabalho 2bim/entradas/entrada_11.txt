@@ -1,0 +1,16 @@
+// ERRO INTENCIONAL: Chave de fechamento faltando no if
+#include <stdio.h>
+
+int main() {
+    int x = 15;
+
+    if (x > 10) {
+        printf("X é maior que 10\n");
+        if (x > 12) {
+            printf("X é maior que 12\n");
+        // Falta a chave de fechamento aqui
+
+    printf("Fim do programa\n");
+
+    return 0;
+}

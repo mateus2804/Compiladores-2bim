@@ -1,0 +1,36 @@
+// Teste de expressões complexas e operador ternário
+#include <stdio.h>
+
+int main() {
+    unsigned int a = 60;
+    unsigned int b = 13;
+
+    // Operações aritméticas
+    unsigned int soma = a + b;
+    unsigned int produto = a * b;
+    unsigned int diferenca = a - b;
+
+    printf("Soma: %u\n", soma);
+    printf("Produto: %u\n", produto);
+    printf("Diferença: %u\n", diferenca);
+
+    // Expressões complexas
+    int x = 5;
+    int y = 10;
+    int z = (x + y) * 2 - (x * y) / 3;
+
+    printf("Resultado: %d\n", z);
+
+    // Operador ternário
+    int max = (x > y) ? x : y;
+    printf("Máximo: %d\n", max);
+
+    // Operadores de incremento/decremento
+    int contador = 0;
+    contador++;
+    contador--;
+
+    printf("Contador: %d\n", contador);
+
+    return 0;
+}

@@ -1,0 +1,15 @@
+// ERRO INTENCIONAL: Parênteses não balanceados em expressão
+#include <stdio.h>
+
+int main() {
+    int a = 10;
+    int b = 20;
+    int c = 30;
+
+    // Expressão com parênteses não balanceados
+    int resultado = ((a + b) * c - (a * 2);
+
+    printf("Resultado: %d\n", resultado);
+
+    return 0;
+}

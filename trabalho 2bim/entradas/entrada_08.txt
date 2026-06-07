@@ -1,0 +1,38 @@
+// Teste de funções recursivas e ponteiros para funções
+#include <stdio.h>
+
+// Função recursiva - Fibonacci
+int fibonacci(int n) {
+    if (n <= 1) {
+        return n;
+    }
+    return fibonacci(n - 1) + fibonacci(n - 2);
+}
+
+// Função recursiva - Fatorial
+int fatorial(int n) {
+    if (n <= 1) {
+        return 1;
+    }
+    return n * fatorial(n - 1);
+}
+
+// Função que recebe ponteiro
+void incrementar(int *valor) {
+    *valor = *valor + 1;
+}
+
+int main() {
+    int num = 5;
+    int fib = fibonacci(num);
+    int fat = fatorial(num);
+
+    printf("Fibonacci de %d: %d\n", num, fib);
+    printf("Fatorial de %d: %d\n", num, fat);
+
+    int x = 10;
+    incrementar(&x);
+    printf("Valor incrementado: %d\n", x);
+
+    return 0;
+}

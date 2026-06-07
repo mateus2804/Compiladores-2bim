@@ -1,0 +1,10 @@
+#include <stdio.h>
+
+int main() {
+    // O caractere '$' não é válido para nomear uma variável em C.
+    int valor$ = 10;
+
+    printf("O valor é: %d\n", valor$)
+
+    return 0;
+}

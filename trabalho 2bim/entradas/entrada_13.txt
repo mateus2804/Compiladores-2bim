@@ -1,0 +1,15 @@
+// ERRO INTENCIONAL: Tipo de retorno incompatível com a função
+#include <stdio.h>
+
+// Função declarada como int mas retorna sem valor
+int calcular(int a, int b) {
+    int resultado = a + b;
+    printf("Calculando...\n");
+    return;
+}
+
+int main() {
+    int x = calcular(5, 10);
+    printf("Resultado: %d\n", x);
+    return 0;
+}

@@ -1,0 +1,12 @@
+#include <stdio.h>
+
+int main() {
+    int x = 5;
+
+    // Faltou a condição dentro dos parênteses do 'if'.
+    if () {
+        printf("x é maior que 0.\n");
+    }
+
+    return 0;
+}
